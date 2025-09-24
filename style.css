@@ -1,0 +1,43 @@
+.calculadora{
+    width: 300px;
+}
+
+.numero{
+    background-color: #f2f2f2;
+    border: 1px solid #ccc;
+    border-radius: 3px; /* esquinas redondeadas */
+    width: 30px;
+    height: 30px;
+    font-weight: bold;
+    color: #333;
+    padding: 5px;
+    margin: 2px;
+}
+
+.signo{
+    background-color: #ebfc57;
+    border: 1px solid #ccc;
+    border-radius: 3px; /* esquinas redondeadas */
+    width: 30px;
+    height: 30px;
+    font-weight: bold;
+    color: #333;
+    padding: 5px;
+    margin: 2px;
+}
+
+#display {
+  width: 260px;              /* ancho del display */
+  height: 60px;              /* altura suficiente para números grandes */
+  background-color: #222;    /* fondo oscuro */
+  color: #fff;               /* texto blanco */
+  font-size: 32px;           /* tamaño del número */
+  font-family: 'Arial', sans-serif;
+  text-align: right;         /* números alineados a la derecha */
+  padding: 10px;             /* espacio interno */
+  border-radius: 8px;        /* esquinas redondeadas */
+  box-shadow: inset 0 -4px 8px rgba(0,0,0,0.3), 0 4px 6px rgba(0,0,0,0.2); /* efecto 3D */
+  overflow-x: auto;          /* si el número es largo, permite scroll horizontal */
+  white-space: nowrap;       /* evitar que se rompa la línea */
+  user-select: none;         /* evita que el usuario seleccione el texto */
+}   
